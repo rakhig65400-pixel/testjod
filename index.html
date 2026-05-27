@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JODGaming8 – Official Gaming Channel</title>
+  <meta name="description" content="JODGaming8 – Your ultimate gaming destination. Epic gameplay, tutorials, highlights and a thriving community." />
+  <meta name="keywords" content="JODGaming8, gaming, YouTube, gaming channel, highlights, tutorials" />
+  <meta property="og:title" content="JODGaming8 – Official Gaming Channel" />
+  <meta property="og:description" content="Epic gameplay, tutorials, highlights and a thriving community." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">JOD<span>Gaming8</span></div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <div class="loader-text">INITIALIZING...</div>
+    </div>
+  </div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">JOD<span>Gaming8</span></a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#content" class="nav-link">Content</a>
+        <a href="#stats" class="nav-link">Stats</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#social" class="nav-link">Social</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" class="section hero-section">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow glow-left"></div>
+    <div class="hero-glow glow-right"></div>
+
+    <div class="hero-wrap container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        LIVE GAMING CREATOR
+      </div>
+
+      <h1 class="hero-title">
+        <span class="title-line">JOD</span>
+        <span class="title-line accent">Gaming8</span>
+      </h1>
+
+      <p class="hero-tagline">Level up your <span class="highlight">gaming experience</span></p>
+      <p class="hero-desc">
+        Epic gameplay, jaw-dropping highlights, and in-depth tutorials.<br>
+        Join the most elite gaming community on the internet.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#content" class="btn btn-primary">
+          <i class="fas fa-play"></i> Watch Content
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          <i class="fas fa-envelope"></i> Get In Touch
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="#" class="social-icon-sm" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="#" class="social-icon-sm" aria-label="Discord"><i class="fab fa-discord"></i></a>
+        <a href="#" class="social-icon-sm" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon-sm" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+        <a href="#" class="social-icon-sm" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-ring ring-1"></div>
+      <div class="hero-ring ring-2"></div>
+      <div class="hero-ring ring-3"></div>
+      <div class="hero-avatar">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="avatar-svg">
+          <defs>
+            <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#00f5ff;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#7b2fff;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+          <polygon points="100,10 190,55 190,145 100,190 10,145 10,55" fill="none" stroke="url(#avatarGrad)" stroke-width="2"/>
+          <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="url(#avatarGrad)" font-family="Orbitron" font-size="28" font-weight="900">JOD</text>
+          <text x="50%" y="70%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="Orbitron" font-size="13" font-weight="600">GAMING8</text>
+        </svg>
+      </div>
+    </div>
+    </div><!-- /.hero-wrap -->
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">WHO I AM</span>
+        <h2 class="section-title">About <span class="accent">JODGaming8</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card glass" data-aos="fade-right" data-aos-delay="100">
+          <div class="about-icon"><i class="fas fa-gamepad"></i></div>
+          <h3>The Journey</h3>
+          <p>Started as a passionate gamer with a dream to share epic moments. Years of dedication and countless hours of gameplay transformed a hobby into a thriving gaming brand that resonates with millions worldwide.</p>
+        </div>
+        <div class="about-card glass" data-aos="fade-up" data-aos-delay="200">
+          <div class="about-icon"><i class="fas fa-trophy"></i></div>
+          <h3>Achievements</h3>
+          <p>Multi-platform award-winning creator recognized for consistent quality content, engaging community management, and pushing the boundaries of gaming entertainment to new heights every single day.</p>
+        </div>
+        <div class="about-card glass" data-aos="fade-left" data-aos-delay="300">
+          <div class="about-icon"><i class="fas fa-users"></i></div>
+          <h3>The Community</h3>
+          <p>Building more than a channel — building a family. Every subscriber is part of the journey. Together we celebrate victories, learn from defeats, and grow into the best gaming community online.</p>
+        </div>
+      </div>
+
+      <div class="about-bio glass" data-aos="fade-up" data-aos-delay="400">
+        <div class="bio-content">
+          <h3>My Story</h3>
+          <p>JODGaming8 isn't just a name — it's a legacy. Born from pure passion for gaming culture, this channel has evolved from raw gameplay clips into a full-scale entertainment hub. From competitive FPS to open-world adventures, every video is crafted to deliver maximum entertainment value.</p>
+          <p>With a relentless focus on quality, authenticity, and community-first content creation, JODGaming8 has become a beacon for gamers who demand more. The mission: redefine what gaming content looks and feels like.</p>
+        </div>
+        <div class="bio-skills">
+          <div class="skill-bar" data-aos="fade-left" data-aos-delay="500">
+            <div class="skill-info"><span>FPS Games</span><span>95%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-bar" data-aos="fade-left" data-aos-delay="550">
+            <div class="skill-info"><span>Open World</span><span>88%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-bar" data-aos="fade-left" data-aos-delay="600">
+            <div class="skill-info"><span>Battle Royale</span><span>92%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-bar" data-aos="fade-left" data-aos-delay="650">
+            <div class="skill-info"><span>Content Quality</span><span>99%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="99"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTENT / VIDEOS ===================== -->
+  <section id="content" class="section content-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">FEATURED VIDEOS</span>
+        <h2 class="section-title">Latest <span class="accent">Content</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="content-grid">
+        <div class="video-card glass featured" data-aos="zoom-in" data-aos-delay="100">
+          <div class="video-thumb">
+            <div class="thumb-bg thumb-1"></div>
+            <div class="play-btn"><i class="fas fa-play"></i></div>
+            <div class="video-badge">FEATURED</div>
+            <div class="video-duration">18:42</div>
+          </div>
+          <div class="video-info">
+            <h3>Ultimate Warzone Domination — 40 Kill Solo Match</h3>
+            <p>Pushing every limit in the most intense battle royale session ever recorded.</p>
+            <div class="video-meta">
+              <span><i class="fas fa-eye"></i> 2.4M views</span>
+              <span><i class="fas fa-clock"></i> 2 days ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card glass" data-aos="zoom-in" data-aos-delay="200">
+          <div class="video-thumb">
+            <div class="thumb-bg thumb-2"></div>
+            <div class="play-btn"><i class="fas fa-play"></i></div>
+            <div class="video-duration">24:07</div>
+          </div>
+          <div class="video-info">
+            <h3>Top 10 Insane Clutch Plays of the Month</h3>
+            <p>The most jaw-dropping moments from this month's sessions.</p>
+            <div class="video-meta">
+              <span><i class="fas fa-eye"></i> 1.1M views</span>
+              <span><i class="fas fa-clock"></i> 1 week ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card glass" data-aos="zoom-in" data-aos-delay="300">
+          <div class="video-thumb">
+            <div class="thumb-bg thumb-3"></div>
+            <div class="play-btn"><i class="fas fa-play"></i></div>
+            <div class="video-duration">31:55</div>
+          </div>
+          <div class="video-info">
+            <h3>Full Pro Settings Guide — Optimize Your Game</h3>
+            <p>The definitive guide to maximizing your competitive performance.</p>
+            <div class="video-meta">
+              <span><i class="fas fa-eye"></i> 876K views</span>
+              <span><i class="fas fa-clock"></i> 2 weeks ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card glass" data-aos="zoom-in" data-aos-delay="150">
+          <div class="video-thumb">
+            <div class="thumb-bg thumb-4"></div>
+            <div class="play-btn"><i class="fas fa-play"></i></div>
+            <div class="video-duration">15:30</div>
+          </div>
+          <div class="video-info">
+            <h3>1v4 Ranked Comeback — Impossible Odds</h3>
+            <p>When everyone gave up, the clutch gene activated.</p>
+            <div class="video-meta">
+              <span><i class="fas fa-eye"></i> 3.2M views</span>
+              <span><i class="fas fa-clock"></i> 3 days ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card glass" data-aos="zoom-in" data-aos-delay="250">
+          <div class="video-thumb">
+            <div class="thumb-bg thumb-5"></div>
+            <div class="play-btn"><i class="fas fa-play"></i></div>
+            <div class="video-duration">42:18</div>
+          </div>
+          <div class="video-info">
+            <h3>24-Hour Gaming Challenge — Survived</h3>
+            <p>Pushed to the absolute limit — what happens when you don't stop?</p>
+            <div class="video-meta">
+              <span><i class="fas fa-eye"></i> 5.7M views</span>
+              <span><i class="fas fa-clock"></i> 1 month ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card glass" data-aos="zoom-in" data-aos-delay="350">
+          <div class="video-thumb">
+            <div class="thumb-bg thumb-6"></div>
+            <div class="play-btn"><i class="fas fa-play"></i></div>
+            <div class="video-duration">19:44</div>
+          </div>
+          <div class="video-info">
+            <h3>Gaming Setup Tour 2025 — Dream Setup Revealed</h3>
+            <p>Every piece of gear behind the ultimate gaming experience.</p>
+            <div class="video-meta">
+              <span><i class="fas fa-eye"></i> 2.9M views</span>
+              <span><i class="fas fa-clock"></i> 3 weeks ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-cta" data-aos="fade-up">
+        <a href="#" class="btn btn-primary"><i class="fab fa-youtube"></i> View All Videos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS ===================== -->
+  <section id="stats" class="section stats-section">
+    <div class="stats-bg"></div>
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">BY THE NUMBERS</span>
+        <h2 class="section-title">Channel <span class="accent">Statistics</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card glass" data-aos="flip-left" data-aos-delay="100">
+          <div class="stat-icon"><i class="fas fa-users"></i></div>
+          <div class="stat-number" data-target="847000">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Subscribers</div>
+        </div>
+        <div class="stat-card glass" data-aos="flip-left" data-aos-delay="200">
+          <div class="stat-icon"><i class="fas fa-eye"></i></div>
+          <div class="stat-number" data-target="124000000">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Total Views</div>
+        </div>
+        <div class="stat-card glass" data-aos="flip-left" data-aos-delay="300">
+          <div class="stat-icon"><i class="fas fa-video"></i></div>
+          <div class="stat-number" data-target="1240">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Videos</div>
+        </div>
+        <div class="stat-card glass" data-aos="flip-left" data-aos-delay="400">
+          <div class="stat-icon"><i class="fab fa-discord"></i></div>
+          <div class="stat-number" data-target="32000">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Community</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">SCREENSHOTS & MOMENTS</span>
+        <h2 class="section-title">Gaming <span class="accent">Gallery</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="100" data-lightbox="1">
+          <div class="gallery-thumb gthumb-1">
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+              <span>Victory Royale</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="150" data-lightbox="2">
+          <div class="gallery-thumb gthumb-2">
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+              <span>Clutch Play</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item tall" data-aos="fade-up" data-aos-delay="200" data-lightbox="3">
+          <div class="gallery-thumb gthumb-3">
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+              <span>Epic Setup</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="250" data-lightbox="4">
+          <div class="gallery-thumb gthumb-4">
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+              <span>Tournament Win</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item wide" data-aos="fade-up" data-aos-delay="300" data-lightbox="5">
+          <div class="gallery-thumb gthumb-5">
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+              <span>Live Stream</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="350" data-lightbox="6">
+          <div class="gallery-thumb gthumb-6">
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+              <span>Gaming Highlights</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+      <div class="lightbox-content">
+        <div class="lightbox-img" id="lightboxImg"></div>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOCIAL ===================== -->
+  <section id="social" class="section social-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">CONNECT WITH ME</span>
+        <h2 class="section-title">Social <span class="accent">Media</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="social-grid">
+        <a href="#" class="social-card glass youtube" data-aos="zoom-in" data-aos-delay="100">
+          <div class="social-icon-wrap"><i class="fab fa-youtube"></i></div>
+          <div class="social-info">
+            <h3>YouTube</h3>
+            <p>847K Subscribers</p>
+            <span class="social-action">Subscribe Now</span>
+          </div>
+          <div class="social-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a href="#" class="social-card glass discord" data-aos="zoom-in" data-aos-delay="200">
+          <div class="social-icon-wrap"><i class="fab fa-discord"></i></div>
+          <div class="social-info">
+            <h3>Discord</h3>
+            <p>32K Members</p>
+            <span class="social-action">Join Server</span>
+          </div>
+          <div class="social-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a href="#" class="social-card glass instagram" data-aos="zoom-in" data-aos-delay="300">
+          <div class="social-icon-wrap"><i class="fab fa-instagram"></i></div>
+          <div class="social-info">
+            <h3>Instagram</h3>
+            <p>215K Followers</p>
+            <span class="social-action">Follow Me</span>
+          </div>
+          <div class="social-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a href="#" class="social-card glass twitter" data-aos="zoom-in" data-aos-delay="400">
+          <div class="social-icon-wrap"><i class="fab fa-x-twitter"></i></div>
+          <div class="social-info">
+            <h3>X / Twitter</h3>
+            <p>98K Followers</p>
+            <span class="social-action">Follow Now</span>
+          </div>
+          <div class="social-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a href="#" class="social-card glass telegram" data-aos="zoom-in" data-aos-delay="500">
+          <div class="social-icon-wrap"><i class="fab fa-telegram"></i></div>
+          <div class="social-info">
+            <h3>Telegram</h3>
+            <p>14K Members</p>
+            <span class="social-action">Join Channel</span>
+          </div>
+          <div class="social-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">GET IN TOUCH</span>
+        <h2 class="section-title">Contact <span class="accent">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
+          <h3>Let's Talk</h3>
+          <p>Have a collaboration idea, sponsorship opportunity, or just want to say hi? Drop a message and I'll get back to you as soon as possible.</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+              <div class="ci-text">
+                <span>Email</span>
+                <strong>contact@jodgaming8.com</strong>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="ci-icon"><i class="fab fa-discord"></i></div>
+              <div class="ci-text">
+                <span>Discord</span>
+                <strong>JODGaming8#0001</strong>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="ci-icon"><i class="fas fa-globe"></i></div>
+              <div class="ci-text">
+                <span>Platform</span>
+                <strong>All Major Platforms</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form glass" data-aos="fade-left" data-aos-delay="200" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's it about?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">JOD<span>Gaming8</span></div>
+            <p>The ultimate gaming destination. Epic content, elite community, and non-stop action.</p>
+            <div class="footer-socials">
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+              <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-nav">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#content">Content</a></li>
+              <li><a href="#stats">Statistics</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-nav">
+            <h4>Platforms</h4>
+            <ul>
+              <li><a href="#">YouTube Channel</a></li>
+              <li><a href="#">Discord Server</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">X / Twitter</a></li>
+              <li><a href="#">Telegram</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 <strong>JODGaming8</strong>. All rights reserved.</p>
+        <p>Made with <i class="fas fa-heart" style="color:#ff3d6e;"></i> for the gaming community</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
